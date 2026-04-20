@@ -21,11 +21,15 @@ mon-serveur/
 Installation et Utilisation:
 
 git clone git@github.com:Laouratou004/mon-serveur-.git
-cd mon-serveur-
+
+- cd mon-serveur-
 
 Installer les dépendances:
-npm install 
+``npm install`` 
+
+Intaller le framework Express: 
+``npm install express``
 
 Lancer le serveur :
-node server.js
+``node server.js``
 
