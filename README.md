@@ -3,20 +3,27 @@
 Ce projet est un petit exercice pratique visant à mettre en place un serveur backend basique, à configurer un environnement Node.js et à gérer le versioning avec Git et GitHub.
 
 ## 🚀 Objectifs de l'exercice
-- Initialisation d'un projet Node.js (`npm init -y`).
-- Création d'un serveur scripté dans `server.js`.
-- Gestion du dépôt local avec Git (branches, commits).
-- Liaison et déploiement vers un dépôt distant sur GitHub.
+Description:
+L'objectif est de construire une base solide pour une application web, en apprenant à :
+- Configurer un environnement Node.js.
+- Gérer les dépendances avec NPM.
+- Créer un serveur web avec le framework Express.
+- Documenter et versionner le code avec Git/GitHub.
 
-## 🛠️ Technologies utilisées
-- **Node.js** : Environnement d'exécution JavaScript côté serveur.
-- **Git & GitHub** : Pour le contrôle de version et l'hébergement du code.
+## 🛠️ Stack Technique
+* **Runtime :** Node.js
+* **Framework :** Express.js
+* **Package Manager :** NPM
+* **Versioning :** Git & GitHub
 
 ## 📁 Structure du projet
 ```text
 mon-serveur/
-├── package.json   # Configuration du projet et dépendances
-└── server.js       # Point d'entrée de l'application (code du serveur)
+├── node_modules/     # Dépendances installées (Express, etc.)
+├── server.js         # Point d'entrée de l'application
+├── package.json      # Configuration et scripts
+├── package-lock.json # Verrouillage des versions des dépendances
+└── README.md         # Documentation
 ```
 Installation et Utilisation:
 
